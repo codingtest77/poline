@@ -236,9 +236,16 @@ body {
 .overlay-box p {
   font-size: 1.1rem;
   color: #333;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
   line-height: 1.6;
   font-weight: 600;
+}
+
+.win-message {
+  font-size: 1.15rem;
+  color: #c2185b;
+  margin-bottom: 2rem;
+  font-weight: 700;
 }
 
 @media (max-width: 600px) {
