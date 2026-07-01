@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <title>Сбей шахед и попади к мужу</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Главное меню -->
+  <div id="menu" class="screen active">
+    <div class="menu-bg"></div>
+    <h1 class="title">Сбей шахед</h1>
+    <p class="subtitle">и попади к мужу</p>
+    <button id="btn-play" class="btn btn-play">Начать играть</button>
+    <button id="btn-exit" class="btn btn-exit">Выйти</button>
+  </div>
+
+  <!-- Игровой экран -->
+  <div id="game" class="screen">
+    <canvas id="canvas"></canvas>
+    <div class="hud-score">Сбито: <span id="score">0</span> / 15</div>
+    <div id="mobile-controls" class="mobile-controls">
+      <div class="move-pad">
+        <button type="button" id="btn-up" class="ctrl-btn" aria-label="Вверх">▲</button>
+        <button type="button" id="btn-down" class="ctrl-btn" aria-label="Вниз">▼</button>
+      </div>
+      <button type="button" id="btn-fire" class="ctrl-btn ctrl-fire" aria-label="Стрелять">ОГОНЬ</button>
+    </div>
+    <div id="win-screen" class="overlay hidden">
+      <div class="overlay-box">
+        <h2>Победа!</h2>
+        <p>Вы сбили 15 шахедов.<br>Попали к мужу!</p>
+        <button id="btn-menu" class="btn btn-play">В меню</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
